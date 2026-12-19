@@ -1,0 +1,45 @@
+# Dependencias
+/node_modules
+/.pnp
+.pnp.*
+.yarn/*
+!.yarn/patches
+!.yarn/plugins
+!.yarn/releases
+!.yarn/versions
+
+# Pruebas
+/coverage
+
+# Next.js
+/.next/
+/out/
+
+# Producción
+/build
+
+# Varios
+.DS_Store
+*.pem
+
+# Logs
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+.pnpm-debug.log*
+
+# Variables de entorno
+.env*
+
+# Vercel
+.vercel
+
+# TypeScript
+*.tsbuildinfo
+next-env.d.ts
+
+# Archivos JSON (credenciales) manteniendo los de configuración
+*.json
+!package.json
+!package-lock.json
+!tsconfig.json
