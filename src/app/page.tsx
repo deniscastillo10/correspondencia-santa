@@ -307,7 +307,7 @@ export default function HomePage() {
   }
 
   return (
-    <div className="fondo-papel-antiguo min-h-screen overflow-x-hidden text-[#241811]">
+    <div className="fondo-papel-antiguo flex min-h-screen flex-col overflow-x-hidden text-[#241811]">
       {/* Capas de nieve y figuras navideñas en el fondo */}
       <div className="nieve-capa-1" aria-hidden="true" />
       <div className="nieve-capa-2" aria-hidden="true" />
@@ -316,7 +316,7 @@ export default function HomePage() {
       {/* Franja superior tipo bastón de dulce más grande y navideña */}
       <div className="relative z-10 h-5 w-full border-b-2 border-[#d49b27]/80 bg-[repeating-linear-gradient(45deg,#c41e2e_0px,#c41e2e_22px,#fffdf8_22px,#fffdf8_36px,#166534_36px,#166534_58px,#fffdf8_58px,#fffdf8_72px)] shadow-xs sm:h-6" />
 
-      <div className="relative z-10 mx-auto max-w-6xl px-4 py-8 sm:px-6 lg:px-8 lg:py-12">
+      <div className="relative z-10 mx-auto flex w-full max-w-6xl flex-1 flex-col px-4 pt-8 pb-6 sm:px-6 lg:px-8 lg:pt-12 lg:pb-8">
         {/* Encabezado */}
         <header className="mb-8 text-center lg:mb-10">
           <div className="mb-3 inline-flex items-center gap-2 rounded-full border border-[#d49b27] bg-[#fbf4e4]/95 px-4 py-1.5 text-xs font-semibold tracking-wide text-[#9c1421] uppercase shadow-xs">
@@ -889,8 +889,20 @@ export default function HomePage() {
               </div>
             )}
           </section>
-        </main >
-      </div >
-    </div >
+        </main>
+
+        <footer className="mt-auto pt-8 text-center text-[13px] text-[#523c2a]/75">
+          Creado por{" "}
+          <a
+            href="https://www.linkedin.com/in/ing-denis-castillo/"
+            target="_blank"
+            rel="noopener noreferrer"
+            className="font-semibold text-[#166534]/85 underline decoration-[#166534]/40 underline-offset-4 transition hover:text-[#166534] hover:decoration-[#166534]"
+          >
+            Denis Castillo
+          </a>
+        </footer>
+      </div>
+    </div>
   );
 }
